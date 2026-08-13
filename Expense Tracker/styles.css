@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    padding:30px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1,h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.summary{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.card{
+    flex:1;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    background:#2196F3;
+    color:white;
+}
+
+.income{
+    background:#4CAF50;
+}
+
+.expense{
+    background:#F44336;
+}
+
+.card p{
+    margin-top:10px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.form input,
+.form select,
+.form button,
+#filter{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.form button{
+    background:#2196F3;
+    color:white;
+    cursor:pointer;
+    border:none;
+}
+
+.form button:hover{
+    background:#1976D2;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#2196F3;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+.edit{
+    background:#FFC107;
+    color:black;
+    border:none;
+    padding:6px 10px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-right:5px;
+}
+
+.delete{
+    background:#F44336;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.summary{
+    flex-direction:column;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+}
